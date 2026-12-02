@@ -1,7 +1,9 @@
 # Portofolio
 Halo, saya Micicho Arinda
 
-Saya berfokus pada pengembangan produk digital berbasis riset pengguna, alur sistem terstruktur, dan analisis risiko. Berpengalaman memimpin perancangan UI/UX, penyusunan dokumentasi produk, serta koordinasi tim teknis.
+Saya berfokus pada pengembangan produk digital end-to-end yang memadukan riset pengguna, perancangan alur sistem terstruktur, dan analisis risiko secara proaktif. Berpengalaman memimpin perancangan UI/UX, menyusun dokumentasi produk yang komprehensif, serta menyelaraskan koordinasi lintas fungsi bersama tim teknis.
+
+Saya mampu mengeksekusi tugas secara mandiri maupun kolaboratif, adaptif dengan teknologi dan dinamika lingkungan kerja baru, tetap fokus di bawah tekanan, serta mampu mengarahkan dan memantau performa tim secara aktif untuk menjaga kualitas produk.
 
 ## Tech Stack & Tools
 * **Product & Project Management:** Notion, Trello, SDLC (Agile/Scrum), User Story / Epics
