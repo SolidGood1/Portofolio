@@ -8,7 +8,7 @@ Saya mampu mengeksekusi tugas secara mandiri maupun kolaboratif, adaptif dengan 
 ## Tech Stack & Tools
 * **Product & Project Management:** Notion, Trello, SDLC (Agile/Scrum), User Story / Epics
 * **UI/UX & Prototyping:** Figma, Wireframing, User Flow, Usability Testing
-* **Development & Infrastructure:** HTML/CSS, JavaScript, Git/GitHub, Docker (DevOps Basic), API Integration, Python
+* **Development & Infrastructure:** HTML/CSS, JavaScript, Git/GitHub, Docker (DevOps Basic), API Integration, Python, C, C++
 
 ## Proyek Individu
 
