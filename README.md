@@ -1,7 +1,7 @@
 # Portofolio
 Halo, saya Micicho Arinda
 
-Halo, saya Micicho Arinda, latar belakang Computer Science dengan peminatan Network Technology. Saya berfokus pada pengembangan produk digital yang memadukan perancangan antarmuka (UI/UX), alur sistem, serta pemahaman infrastruktur, jaringan, dan dasar keamanan jaringan (seperti CIA triad, OSI layer, dan OWASP), didukung pengalaman dalam riset pengguna, penyusunan alur/dokumentasi proyek, serta koordinasi lintas fungsi bersama tim teknis. Terbiasa bekerja mandiri maupun kolaboratif mulai dari perancangan alur dan antarmuka, pengembangan front-end, hingga beradaptasi di bawah tekanan dan mengawal progress tim untuk menjaga kualitas hasil.
+Latar belakang Computer Science dengan peminatan Network Technology. Saya berfokus pada pengembangan produk digital yang memadukan perancangan antarmuka (UI/UX), alur sistem, serta pemahaman infrastruktur, jaringan, dan dasar keamanan jaringan (seperti CIA triad, OSI layer, dan OWASP), didukung pengalaman dalam riset pengguna, penyusunan alur/dokumentasi proyek, serta koordinasi lintas fungsi bersama tim teknis. Terbiasa bekerja mandiri maupun kolaboratif mulai dari perancangan alur dan antarmuka, pengembangan front-end, hingga beradaptasi di bawah tekanan dan mengawal progress tim untuk menjaga kualitas hasil.
 
 ## Tech Stack & Tools
 - **UI/UX, Visual & Multimedia:** Figma, Wireframing, User Flow, Usability Testing, Adobe Illustrator, Adobe Photoshop, Adobe Premiere Pro, Adobe Animate, Canva
