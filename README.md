@@ -1,14 +1,13 @@
 # Portofolio
 Halo, saya Micicho Arinda
 
-Saya berfokus pada pengembangan produk digital end-to-end yang memadukan riset pengguna, perancangan alur sistem terstruktur, dan analisis risiko secara proaktif. Berpengalaman memimpin perancangan UI/UX, menyusun dokumentasi produk yang komprehensif, serta menyelaraskan koordinasi lintas fungsi bersama tim teknis.
-
-Saya mampu mengeksekusi tugas secara mandiri maupun kolaboratif, adaptif dengan teknologi dan dinamika lingkungan kerja baru, tetap fokus di bawah tekanan, serta mampu mengarahkan dan memantau performa tim secara aktif untuk menjaga kualitas produk.
+Halo, saya Micicho Arinda, latar belakang Computer Science dengan peminatan Network Technology. Saya berfokus pada pengembangan produk digital yang memadukan perancangan antarmuka (UI/UX), alur sistem, serta pemahaman infrastruktur, jaringan, dan dasar keamanan jaringan (seperti CIA triad, OSI layer, dan OWASP), didukung pengalaman dalam riset pengguna, penyusunan alur/dokumentasi proyek, serta koordinasi lintas fungsi bersama tim teknis. Terbiasa bekerja mandiri maupun kolaboratif mulai dari perancangan alur dan antarmuka, pengembangan front-end, hingga beradaptasi di bawah tekanan dan mengawal progress tim untuk menjaga kualitas hasil.
 
 ## Tech Stack & Tools
-* **Product & Project Management:** Notion, Trello, SDLC (Agile/Scrum), User Story / Epics
-* **UI/UX & Prototyping:** Figma, Wireframing, User Flow, Usability Testing
-* **Development & Infrastructure:** HTML/CSS, JavaScript, Git/GitHub, Docker (DevOps Basic), API Integration, Python, C, C++
+- **UI/UX, Visual & Multimedia:** Figma, Wireframing, User Flow, Usability Testing, Adobe Illustrator, Adobe Photoshop, Adobe Premiere Pro, Adobe Animate, Canva
+- **Web Development & Programming:** HTML/CSS, JavaScript, Python, C, Java, API Integration, Git/GitHub
+- **Networking, Security & Infrastructure:** OSI Layer, CIA Triad, OWASP (Basic), Common Cyber Attacks (Basic), Docker (Basic)
+- **Product, Project & Office Tools:** Notion, Trello, SDLC (Agile/Scrum), User Stories / Epics, Microsoft Word, Microsoft Excel, Microsoft PowerPoint
 
 ## Proyek Individu
 
